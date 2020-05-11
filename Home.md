@@ -1,4 +1,4 @@
-Welcome to the AtomArchitecture wiki!
+# Welcome to the AtomArchitecture wiki!
 
 This is the main project page for developing the underlying framework for connecting all aspects of this encompassing design.
 
