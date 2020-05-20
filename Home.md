@@ -15,6 +15,16 @@ Each component will be designed and modularize for easy project creation. With t
 ### AtomBlocks - PHP/Mysql web based architecture
 Simple installable framework. Entire web system will be built with identical blocks, which then are specified by function and can be linked. System has two sections, front end and back design end. Front end blocks can be joined together to perform similar structures.
 
+Complete simplicity. Goal to minimize overall code by including this into a single packaged AtomBlock. This PHP based code block will then create complex applications using a template and module system.
+
+Put two blocks together and bam you have a module.
+
+Two layers: 
+Top layer for visual representation and interaction. Bottom layer for back end functionality and code. Top layer will have it's own unique style. Bottom layer will have everything look concave with each style representing the function.
+
+Bottom Layer
+This will will be able to to stacked like blocks in minecraft. 
+
 ### AtomEngine - Vulkan/OpenGL based graphics renderer
 Different approach to graphics rendering. Engine is based on "Atoms". Screen refresh rate and fps is chosen and engine works around the limitations of the system rendering it.
 Each "Atom" has built in physical properties along with anti-aliasing. Designed to compute together and automatically act as single mass as player moves away from certain areas. Making the current focus and area viewed taking up the most processing and other aspects using compression algorithms to generalize physics and 
